@@ -5,7 +5,7 @@
 1. [Android開発環境構築]()
     1. [androidstudio](androidstudio)
     1. [kotolin](kotlin)
-    1. [genymotion](genypotion)
+    1. [genymotion](genymotion)
 1. [Androidエコシステムとサイクル](lifecycle)
 1. [画面遷移](transitioning)
 2. [ローカルデータの保存、更新](localdata)
