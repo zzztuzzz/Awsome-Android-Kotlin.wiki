@@ -1,0 +1,1 @@
+[slackチャンネルkotlinlangの会](http://kotlinlang-jp.herokuapp.com/)
