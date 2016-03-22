@@ -15,3 +15,4 @@
 
 6. [ソース一覧まとめ](https://github.com/pawegio/awesome-android)
 7. [kotlin/java文法対応表まとめ]()
+8. [kotlinコミュニティまとめ](hotcommunity)
