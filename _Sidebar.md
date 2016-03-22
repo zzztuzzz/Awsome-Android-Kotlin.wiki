@@ -4,7 +4,7 @@
     1. [kotolin](https://www.google.co.jp/)
 1. [Androidエコシステムとサイクル](https://www.google.co.jp/)
 1. [画面遷移](https://www.google.co.jp/)
-2. [データの保存、更新realm]()
+2. [ローカルデータの保存、更新]()
 4. [通信,jsonパース]()
 5. [アニメーション作成,UX]()
 
